@@ -1,0 +1,115 @@
+.app-shell {
+  background-color: #f7f8fa;
+}
+
+.venue-brand {
+  color: #17243b;
+  letter-spacing: -0.03em;
+}
+
+.brand-mark {
+  display: inline-grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.5rem;
+  background: #e8eef8;
+  color: #244b88;
+  font-size: 1rem;
+}
+
+.navbar .nav-link {
+  color: #4c5667;
+}
+
+.navbar .nav-link.active {
+  color: #244b88;
+}
+
+.page-intro {
+  background-color: #edf2f8;
+  border-bottom: 1px solid #e0e6ef;
+}
+
+.page-intro .text-primary {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.filter-panel,
+.booking-form-card {
+  border-color: #e1e6ee;
+  box-shadow: 0 0.25rem 1rem rgba(23, 36, 59, 0.04);
+}
+
+.venue-card {
+  border-color: #e1e6ee;
+  box-shadow: 0 0.25rem 0.9rem rgba(23, 36, 59, 0.04);
+  overflow: hidden;
+}
+
+.venue-card-image-wrap {
+  height: 220px;
+  position: relative;
+  background: #e9edf2;
+}
+
+.venue-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.shortlist-button {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: #fff;
+  color: #25334a;
+}
+
+.shortlist-button.active {
+  color: #a52c46;
+}
+
+.event-badge {
+  background: #edf2f8;
+  color: #344967;
+  font-weight: 500;
+}
+
+.venue-detail-image {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+}
+
+.booking-form-card {
+  top: 1.5rem;
+}
+
+.amenity-item {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e1e6ee;
+  border-radius: 0.375rem;
+  background: #fff;
+}
+
+.empty-panel {
+  border: 1px solid #e1e6ee;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+@media (max-width: 575.98px) {
+  .page-intro {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .venue-card-image-wrap {
+    height: 200px;
+  }
+}
